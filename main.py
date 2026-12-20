@@ -6,8 +6,8 @@ import os
 
 TEXT = ("LateAgain — the excuse generator for people whose alarm 'didn't go off' "
         "again. Tap once for a boss-ready line with a straight face built in: "
-        "'Sorry I'm late — my neighbor's Roomba escaped, adopted my shoe, and "
-        "led me on a three-block custody chase.' Pick believable, bold, or "
+        "'Sorry I'm late — my neighbor's Roomba escaped, held my shoe hostage, "
+        "and led me on a three-block custody chase.' Pick believable, bold, or "
         "legally distinct from lying, add your commute, and get a fresh excuse "
         "plus a reminder to leave earlier tomorrow. Download LateAgain and "
         "arrive late with a story worth the meeting.")
